@@ -36,7 +36,7 @@ describe('day 01', () => {
   });
 
   // Unskip once part 2 unlocks (`pnpm new 1` again prints the guessed answer).
-  test.skip('part 2 example', () => {
+  test('part 2 example', () => {
     expect(part2(input)).toBe(0);
   });
 });
